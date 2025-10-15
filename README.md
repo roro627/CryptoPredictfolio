@@ -45,8 +45,8 @@ CryptoPredictfolio est une application PHP permettant :
 
 ```bash
 # 1. Cloner le dépôt
-git clone <repo-url>
-cd code
+git clone https://github.com/roro627/CryptoPredictfolio
+cd CryptoPredictfolio
 
 # 2. Installer les dépendances PHP
 composer install
